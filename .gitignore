@@ -1,0 +1,18 @@
+# Virtual environment
+myenv/
+
+# Dataset (large, and redistributing it may violate Kaggle's terms)
+NEU-DET/
+neu-surface-defect-da*/
+*.zip
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
